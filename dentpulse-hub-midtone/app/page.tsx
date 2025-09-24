@@ -1,0 +1,1 @@
+import { Hero, Features, PromoBanner, BusinessHub, PreviewTabs, Pricing, Security } from '@/components/landing';export default function Page(){return(<main className='space-y-8'><Hero/><Features/><PromoBanner/><BusinessHub/><PreviewTabs/><Pricing/><Security/></main>);}

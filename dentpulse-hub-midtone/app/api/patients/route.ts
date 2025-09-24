@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server';export async function GET(){return NextResponse.json([{id:'P-1001',name:'John Carter',status:'Checked In'},{id:'P-1027',name:'Emily Chen',status:'Confirmed'},{id:'P-1088',name:'Marcus Hill',status:'Scheduled'}]);}

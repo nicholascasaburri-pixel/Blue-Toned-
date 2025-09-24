@@ -1,0 +1,1 @@
+Deploy to Vercel → Framework: Next.js, Root: ./, Env Vars: none. Routes: /, /app, /navigate, /supplies, /promos, /api/hello, /health.

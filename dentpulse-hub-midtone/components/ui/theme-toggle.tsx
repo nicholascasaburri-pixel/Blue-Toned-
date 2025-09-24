@@ -1,0 +1,1 @@
+"use client";import { Button } from './button';import { useTheme } from 'next-themes';export function ThemeToggle(){const {theme,setTheme}=useTheme();const next=theme==='dark'?'light':'dark';return <Button variant='outline' onClick={()=>setTheme(next)}>{theme==='dark'?'Light':'Dark'} mode</Button>;}

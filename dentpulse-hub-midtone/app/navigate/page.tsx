@@ -1,0 +1,1 @@
+export default function Page(){return(<main className='max-w-4xl mx-auto px-6 py-12'><h1 className='text-2xl font-semibold text-brand'>Navigate Business Services</h1><p className='mt-3 text-muted'>Coming soon: credentialing, compliance, RCM, training, and more.</p></main>);}

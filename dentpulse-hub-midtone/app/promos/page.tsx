@@ -1,0 +1,1 @@
+export default function Page(){return(<main className='max-w-4xl mx-auto px-6 py-12'><h1 className='text-2xl font-semibold text-brand'>Current Promotions</h1><ul className='mt-3 space-y-3'><li>• 20% off Imaging Module (ends Oct 31)</li><li>• 2 months free on Growth plan (annual)</li><li>• Free on-site training for Enterprise</li></ul></main>);}

@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mid-tone slate background with subtle gradients */
+:root {
+  --bg1: #eaf2ff; /* light blue tint for top */
+  --bg2: #f6f7fb; /* soft neutral */
+  --tile: rgba(255,255,255,0.85);
+  --tile-border: rgba(37, 99, 235, 0.15); /* #2563eb with alpha */
+  --muted: #5b6478;
+  --heading: #2563eb; /* brand blue */
+}
+
+body {
+  background:
+    radial-gradient(900px 600px at 0% 0%, var(--bg1) 0%, transparent 60%),
+    radial-gradient(900px 600px at 100% 10%, #dff7ff 0%, transparent 55%),
+    radial-gradient(800px 600px at 50% 100%, #e9e7ff 0%, transparent 55%),
+    linear-gradient(180deg, var(--bg2) 0%, #ffffff 100%);
+  color: #1f2937; /* gray-800 for body */
+  min-height: 100vh;
+}
+
+/* Glassy tile, but lighter */
+.tile {
+  background: var(--tile);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--tile-border);
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(37,99,235,0.06), inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+.text-muted { color: var(--muted); }
+.text-brand { color: var(--heading); }
+
+/* Accent button gradient with #2563eb */
+.btn-accent {
+  background-image: linear-gradient(90deg, #2563eb 0%, #22d3ee 100%);
+  color: white;
+}
+.btn-accent:hover { filter: brightness(0.98); }
+
+.btn-outline {
+  background: var(--tile);
+  border: 1px solid var(--tile-border);
+  color: #2563eb;
+}
+.btn-outline:hover { background: rgba(255,255,255,0.95); }
+
+header .tile, footer .tile { border-radius: 1rem; }
